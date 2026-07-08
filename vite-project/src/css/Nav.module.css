@@ -1,0 +1,133 @@
+.navbar{
+    height:65px;
+    width:100%;
+    background:#0f0f0f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 25px;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.menu{
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    cursor:pointer;
+}
+
+.youtube{
+    color:red;
+    font-size:34px;
+}
+
+.logo span{
+    color:white;
+    font-size:23px;
+    font-weight:700;
+}
+
+.center{
+    display:flex;
+    align-items:center;
+}
+
+.searchBox{
+    display:flex;
+}
+
+.searchBox input{
+    width:560px;
+    height:42px;
+    border:1px solid #303030;
+    background:#121212;
+    color:white;
+    padding-left:18px;
+    font-size:16px;
+    border-radius:25px 0 0 25px;
+    outline:none;
+}
+
+.searchBox button{
+    width:65px;
+    border:none;
+    background:#222;
+    color:white;
+    border-radius:0 25px 25px 0;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.mic{
+    width:42px;
+    height:42px;
+    background:#222;
+    border-radius:50%;
+    margin-left:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    cursor:pointer;
+}
+
+.mic:hover{
+    background:#353535;
+}
+
+.right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.create{
+    height:40px;
+    padding:0 18px;
+    border:none;
+    border-radius:20px;
+    background:#272727;
+    color:white;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.create:hover{
+    background:#3d3d3d;
+}
+
+.bell{
+    color:white;
+    font-size:21px;
+    cursor:pointer;
+}
+
+.profile{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#00897b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
